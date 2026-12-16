@@ -43,6 +43,26 @@ the Print button, so you can check the page size and margins.
 
 Put your key in `appsettings.json` → `Syncfusion:LicenseKey`. Without it, the output has a trial watermark.
 
+- Don't have a license? Start a [30-day free trial](https://www.syncfusion.com/downloads), or check whether you
+  qualify for the [free Community License](https://www.syncfusion.com/products/communitylicense).
+- [How to generate a license key](https://help.syncfusion.com/common/essential-studio/licensing/how-to-generate)
+- [How to register the license key in an application](https://help.syncfusion.com/common/essential-studio/licensing/how-to-register-in-an-application)
+
+## Documentation
+
+Word to PDF conversion:
+- [Convert Word to PDF in ASP.NET Core](https://help.syncfusion.com/document-processing/word/conversions/word-to-pdf/net/convert-word-document-to-pdf-in-asp-net-core)
+- [NuGet packages required for Word to PDF](https://help.syncfusion.com/document-processing/word/conversions/word-to-pdf/net/nuget-packages-required-word-to-pdf)
+
+PDF to image conversion:
+- [Convert PDF to image in ASP.NET Core](https://help.syncfusion.com/document-processing/pdf/conversions/pdf-to-image/net/convert-pdf-file-to-image-in-asp-net-core)
+- [NuGet packages required for PDF to image](https://help.syncfusion.com/document-processing/pdf/conversions/pdf-to-image/net/nuget-packages-required)
+- [PdfToImageConverter API reference](https://help.syncfusion.com/cr/document-processing/Syncfusion.PdfToImageConverter.PdfToImageConverter.html)
+
+Products:
+- [Syncfusion .NET PDF Library](https://www.syncfusion.com/document-sdk/net-pdf-library)
+- [Syncfusion .NET Word Library](https://www.syncfusion.com/document-sdk/net-word-library)
+
 ## Notes
 
 - **Windows only.** `System.Drawing.Printing` works only on Windows. The printers are the ones installed for the
